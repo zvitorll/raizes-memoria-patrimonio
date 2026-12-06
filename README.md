@@ -27,9 +27,9 @@ Atualmente, o projeto encontra-se em fase de prototipação para demonstração 
 ## 🛠️ Tecnologias Utilizadas
 
 **Versão Atual (Protótipo):**
-* ![HTML5](https://shields.io) **HTML5** (Estrutura semântica)
-* ![CSS3](https://shields.io) **CSS3** (Estilização e responsividade)
-* ![JavaScript](https://shields.io) **JavaScript Vanilla** (Lógica de desbloqueio, manipulação do DOM e armazenamento local)
+* **HTML5** (Estrutura semântica)
+* **CSS3** (Estilização e responsividade)
+* **JavaScript Vanilla** (Lógica de desbloqueio, manipulação do DOM e armazenamento local)
 
 **Roadmap Tecnológico (Futuras Integrações):**
 * Banco de dados (PostgreSQL)
@@ -70,12 +70,18 @@ Atualmente, o projeto encontra-se em fase de prototipação para demonstração 
 ## 📂 Estrutura de Pastas
 
 ```text
-raizes/
+raizes-memoria-patrimonio/
 ├── index.html
+├── catalogo.html
 ├── css/
-│   └── style.css
+│   └── global.css
+│   └── home.css
+│   └── catalogo.css
 ├── js/
-│   └── script.js
+│   └── app.js
+│   └── data.js
+│   └── index.js
+│   └── catalogo.js
 ├── assets/
 └── README.md
 ```
@@ -85,10 +91,10 @@ raizes/
 ## 👥 Autores e Colaboradores
 
 * **Gabriel Vitor** - *Desenvolvimento* - https://github.com/zvitorll
-* **Luís Guilherme** - *Desenvolvimento e Idealização* -
+* **Luís Guilherme** - *Desenvolvimento e Idealização* - https://github.com/AlbuquerqueMelo
 
 ---
 
 ## 📄 Licença
 
-Este projeto está sob a licença `[PREENCHER: Ex: MIT / Uso Acadêmico]`. Veja o arquivo [LICENSE](LICENSE) para mais detalhes.
+Este projeto está sob a licença **MIT**. Veja o arquivo [LICENSE](LICENSE) para mais detalhes.
