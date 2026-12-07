@@ -5,7 +5,9 @@ function definirAcessoCompleto(status) {
 }
 
 function verificarAcessoCompleto() {
-    return localStorage.getItem("caminharte_acesso_completo") === "true";
+    const valor = localStorage.getItem("caminharte_acesso_completo");
+    // Retorna true se o valor salvo for a string "true" ou o booleano true
+    return valor === "true" || valor === true;
 }
 
 function validarQrCode(textoLido) {

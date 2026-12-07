@@ -2,7 +2,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const dialogs = document.querySelectorAll('dialog');
     const cards = document.querySelectorAll('.catalago');
 
-    // Verifica o nível de acesso utilizando a função definida no app.js
+    // Verifica o nível de acesso utilizando a função robusta do app.js
     const temAcessoTotal = typeof verificarAcessoCompleto === 'function' && verificarAcessoCompleto();
 
     // Aplica ou remove a classe de restrição com base no privilégio escolhido
@@ -13,6 +13,9 @@ document.addEventListener('DOMContentLoaded', () => {
             card.classList.remove('acesso-limitado');
         }
     });
+
+    // Resto do código do catálogo (busca e modais)...
+});
 
     // Funcionalidade da barra de busca
     const inputBusca = document.getElementById('input-busca');
@@ -66,4 +69,3 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     });
 });
-```[cite: 9, 10]
