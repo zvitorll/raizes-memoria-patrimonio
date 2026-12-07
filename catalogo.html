@@ -17,39 +17,56 @@
             <div class="container">
                 <h1 class="page-header">Catálogo</h1>
 
+                <!-- Barra de Busca -->
+                <div class="busca-container">
+                    <input type="text" id="input-busca" placeholder="Pesquisar túmulo por nome ou descrição..." />
+                </div>
+
                 <div class="row">
                     <!-- Item 1 -->
                     <div class="catalago">
-                        <h3><a href="#">Túmulo 1</a></h3>
+                        <h3><a href="#">Túmulo de Pe. João Maria </a></h3>
                         <a href="#"><img class="img-responsive" src="assets/t01.jpg" alt="Túmulo 01"></a>
                         
                         <button onclick="document.getElementById('meu-popup-1').showModal()">Abrir</button>
                         
-                        <dialog id="meu-popup-1">
-                            <p>Conteúdo do pop-up do Túmulo 1.</p>
-                            <button onclick="this.closest('dialog').close()">Fechar</button>
+                        <dialog id="meu-popup-1" class="modal-catalogo">
+                            <div class="modal-conteudo">
+                                <img src="assets/t01.jpg" alt="Túmulo de Pe. João Maria" class="modal-img">
+                                <div class="modal-info">
+                                    <h3>Túmulo 1</h3>
+                                    <p>Descrição completa, histórica e arquitetônica detalhada do túmulo 1, apresentando os elementos artísticos e a relevância do patrimônio funerário.</p>
+                                </div>
+                                <button class="btn-fechar-modal" onclick="this.closest('dialog').close()">Fechar</button>
+                            </div>
                         </dialog>
                         
                         <p class="descricao-card">
-                            <span class="texto-visivel">Descrição básica do túmulo.</span>
+                            <span class="texto-visivel">Descrição básica do túmulo 1.</span>
                             <span class="texto-oculto"> Detalhes históricos avançados e informações completas restritas ao acervo.</span>
                         </p>
                     </div>
                     
                     <!-- Item 2 -->
                     <div class="catalago">
-                        <h3><a href="#">Túmulo 2</a></h3>
+                        <h3><a href="#">Túmulo de Dr. Pedro Velho </a></h3>
                         <a href="#"><img class="img-responsive" src="assets/t02.jpg" alt="Túmulo 02"></a>
                         
                         <button onclick="document.getElementById('meu-popup-2').showModal()">Abrir</button>
                         
-                        <dialog id="meu-popup-2">
-                            <p>Conteúdo do pop-up do Túmulo 2.</p>
-                            <button onclick="this.closest('dialog').close()">Fechar</button>
+                        <dialog id="meu-popup-2" class="modal-catalogo">
+                            <div class="modal-conteudo">
+                                <img src="assets/t02.jpg" alt="Túmulo de Dr. Pedro Velho" class="modal-img">
+                                <div class="modal-info">
+                                    <h3>Túmulo 2</h3>
+                                    <p>Descrição completa, histórica e arquitetônica detalhada do túmulo 2, destacando a iconografia, simbologia e o contexto da época.</p>
+                                </div>
+                                <button class="btn-fechar-modal" onclick="this.closest('dialog').close()">Fechar</button>
+                            </div>
                         </dialog>
                         
                         <p class="descricao-card">
-                            <span class="texto-visivel">Descrição básica do túmulo.</span>
+                            <span class="texto-visivel">Descrição básica do túmulo 2.</span>
                             <span class="texto-oculto"> Detalhes históricos avançados e informações completas restritas ao acervo.</span>
                         </p>
                     </div>

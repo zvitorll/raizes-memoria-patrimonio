@@ -203,3 +203,28 @@ dialog button:hover {
     color: #b4693e;
     font-weight: 600;
 }
+
+.busca-container {
+    width: 100%;
+    margin-bottom: 32px;
+}
+
+#input-busca {
+    width: 100%;
+    max-width: 480px;
+    padding: 14px 18px;
+    font-family: 'Inter', Arial, sans-serif;
+    font-size: 0.95rem;
+    color: #1e2538;
+    background-color: #f8fafc;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    outline: none;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+#input-busca:focus {
+    border-color: #d99b26;
+    box-shadow: 0 0 0 3px rgba(217, 155, 38, 0.15);
+    background-color: #ffffff;
+}

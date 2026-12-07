@@ -14,6 +14,26 @@ document.addEventListener('DOMContentLoaded', () => {
         }
     });
 
+    // Funcionalidade da barra de busca
+    const inputBusca = document.getElementById('input-busca');
+
+    if (inputBusca) {
+        inputBusca.addEventListener('input', (e) => {
+            const termo = e.target.value.toLowerCase().trim();
+
+            cards.forEach((card) => {
+                const textoCard = card.textContent.toLowerCase();
+                
+                // Se o texto do card incluir o que foi digitado, ele aparece; senão, é ocultado
+                if (textoCard.includes(termo)) {
+                    card.classList.remove('escondido');
+                } else {
+                    card.classList.add('escondido');
+                }
+            });
+        });
+    }
+
     // 1. Permite fechar o pop-up clicando fora da caixa (no backdrop)
     dialogs.forEach((dialog) => {
         dialog.addEventListener('click', (event) => {
@@ -46,3 +66,4 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     });
 });
+```[cite: 9, 10]
