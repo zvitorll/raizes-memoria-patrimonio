@@ -1,0 +1,198 @@
+.main-catalogo {
+  width: 100%;
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 64px 48px 40px;
+}
+
+/* Cabeçalho da seção */
+.catalogo-topo {
+  margin-bottom: 40px;
+  padding-bottom: 28px;
+  border-bottom: 1px solid var(--borda);
+}
+
+.catalogo-topo h5 {
+  font-family: var(--fonte-texto);
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--terracota);
+  text-transform: uppercase;
+  letter-spacing: 0.2em;
+  margin-bottom: 16px;
+}
+
+.catalogo-topo h2 {
+  font-family: var(--fonte-titulo);
+  font-size: 2.8rem;
+  font-weight: 500;
+  color: var(--marinho-texto);
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+  margin-bottom: 14px;
+}
+
+.catalogo-topo p {
+  font-size: 1.05rem;
+  color: var(--slate-700);
+  line-height: 1.65;
+  max-width: 560px;
+}
+
+/* Grade */
+.grade {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 24px;
+}
+
+/* Card */
+.item {
+  display: flex;
+  flex-direction: column;
+  background-color: #ffffff;
+  border: 1px solid var(--borda);
+  border-radius: 6px;
+  overflow: hidden;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.item:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 24px rgba(15, 23, 42, 0.12);
+  border-color: var(--dourado);
+}
+
+.item-imagem {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+}
+
+.item-imagem img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.35s ease;
+}
+
+.item:hover .item-imagem img {
+  transform: scale(1.04);
+}
+
+.item-corpo {
+  padding: 20px 22px 24px;
+}
+
+.item-corpo h3 {
+  font-family: var(--fonte-titulo);
+  font-size: 1.35rem;
+  font-weight: 500;
+  color: var(--marinho-texto);
+  letter-spacing: -0.01em;
+  margin-bottom: 8px;
+}
+
+.item-corpo p {
+  font-size: 0.9rem;
+  color: var(--slate-600);
+  line-height: 1.6;
+}
+
+/* Pop-up (mesmo estilo do .modal-camera da home) */
+.modal-item {
+  margin: auto;
+  width: 90%;
+  max-width: 560px;
+  padding: 0;
+  border: none;
+  border-radius: 10px;
+  overflow: hidden;
+  background-color: #ffffff;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+}
+
+.modal-item::backdrop {
+  background-color: rgba(11, 25, 56, 0.75);
+  backdrop-filter: blur(3px);
+}
+
+.popup-imagem img {
+  width: 100%;
+  max-height: 320px;
+  object-fit: cover;
+}
+
+.popup-texto {
+  padding: 24px;
+}
+
+.popup-texto h3 {
+  font-family: var(--fonte-titulo);
+  font-size: 1.5rem;
+  font-weight: 500;
+  color: var(--marinho);
+  margin-bottom: 10px;
+}
+
+.popup-texto p {
+  font-size: 0.95rem;
+  color: var(--slate-600);
+  line-height: 1.65;
+}
+
+.popup-fechar {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  width: 34px;
+  height: 34px;
+  border: none;
+  border-radius: 50%;
+  background-color: #ffffff;
+  color: var(--marinho);
+  font-size: 1.4rem;
+  line-height: 1;
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.popup-fechar:hover {
+  background-color: var(--dourado);
+}
+
+/* Botão no estilo dos .btn-explorar (caso use o botão que abre pop-up) */
+.botao {
+  padding: 14px 26px;
+  border: none;
+  border-radius: 6px;
+  background-color: var(--marinho);
+  color: #ffffff;
+  font-size: 0.95rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, filter 0.2s ease;
+}
+
+.botao:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 24px rgba(15, 23, 42, 0.12);
+  filter: brightness(1.04);
+}
+
+/* Responsivo (mesmo breakpoint da home) */
+@media (max-width: 850px) {
+  .main-catalogo {
+    padding: 40px 20px 32px;
+  }
+
+  .catalogo-topo h2 {
+    font-size: 2.2rem;
+  }
+
+  .grade {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+}

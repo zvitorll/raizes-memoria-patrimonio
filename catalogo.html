@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-br">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -9,7 +9,39 @@
 </head>
 <body>
 
+    <main>
+        <section id="catalago" class="bloco">
+        <div class="container">
+        <h1 class="page-header">Catálogo</h1>
 
+        <div class="row">
+            <div class="catalago">
+			 <h3><a href="#">Tumulo 1</a></h3>
+                <a href="#"><img class="img-responsive" src="assets/t01.jpg" alt="t01"></a>
+        
+        
+            <button onclick="document.getElementById('meu-popup').showModal()">Abrir</button>
+            <dialog id="meu-popup">
+            <p>Conteúdo do pop-up.</p>
+            <button onclick="this.closest('dialog').close()">Fechar</button>
+            </dialog>
+                    <p>Descrição do tumulo.</p>
+                    </div>
+                    
+                    <div class="catalago">
+					    <h3><a href="#">Tumulo 2</a></h3>
+                        <a href="#"><img class="img-responsive" src="assets/t02.jpg" alt="t02"></a>
+                        <button onclick="document.getElementById('meu-popup').showModal()">Abrir</button>
+            <dialog id="meu-popup">
+            <p>Conteúdo do pop-up.</p>
+            <button onclick="this.closest('dialog').close()">Fechar</button>
+            </dialog>
+                        <p>Descrição do tumulo.</p>
+                    </div>
+            </div>
+        </div>
+    </section>
+    </main>
 
     <script src="js/data.js"></script>
     <script src="js/app.js"></script>
