@@ -58,7 +58,7 @@ Atualmente, o projeto encontra-se em fase de prototipação para demonstração 
    ```
 2. Acesse a pasta do projeto:
    ```bash
-   cd projeto-raizes
+   cd raizes-memoria-patrimonio
    ```
 3. Abra o arquivo `index.html` diretamente no seu navegador de preferência (ou utilize a extensão *Live Server* no VS Code).
 
