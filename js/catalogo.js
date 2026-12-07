@@ -2,16 +2,17 @@ document.addEventListener('DOMContentLoaded', () => {
     const dialogs = document.querySelectorAll('dialog');
     const cards = document.querySelectorAll('.catalago');
 
-    // Adicionar logo no início de: document.addEventListener('DOMContentLoaded', () => { ... })
-const temAcessoTotal = typeof verificarAcessoCompleto === 'function' && verificarAcessoCompleto();
+    // Verifica o nível de acesso utilizando a função definida no app.js
+    const temAcessoTotal = typeof verificarAcessoCompleto === 'function' && verificarAcessoCompleto();
 
-cards.forEach((card) => {
-    if (!temAcessoTotal) {
-        card.classList.add('acesso-limitado');
-    } else {
-        card.classList.remove('acesso-limitado');
-    }
-});
+    // Aplica ou remove a classe de restrição com base no privilégio escolhido
+    cards.forEach((card) => {
+        if (!temAcessoTotal) {
+            card.classList.add('acesso-limitado');
+        } else {
+            card.classList.remove('acesso-limitado');
+        }
+    });
 
     // 1. Permite fechar o pop-up clicando fora da caixa (no backdrop)
     dialogs.forEach((dialog) => {
