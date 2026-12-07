@@ -328,6 +328,83 @@
     display: block;
 }
 
+.modal-camera {
+    margin: auto;
+    border: none;
+    border-radius: 10px;
+    padding: 0;
+    max-width: 420px;
+    width: 90%;
+    background-color: #ffffff;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+}
+
+.modal-camera::backdrop {
+    background-color: rgba(11, 25, 56, 0.75);
+    backdrop-filter: blur(3px);
+}
+
+.modal-camera-conteudo {
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.modal-camera-topo {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 12px;
+}
+
+.modal-camera-topo h3 {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 1.4rem;
+    color: #0b1938;
+}
+
+.btn-fechar {
+    background: none;
+    border: none;
+    font-size: 1.3rem;
+    color: #64748b;
+    cursor: pointer;
+}
+
+.modal-camera-conteudo p {
+    font-family: 'Inter', sans-serif;
+    font-size: 0.9rem;
+    color: #475569;
+    margin-bottom: 16px;
+}
+
+#leitor-camera {
+    width: 100%;
+    border-radius: 8px;
+    overflow: hidden;
+    margin-bottom: 12px;
+}
+
+.msg-status {
+    font-weight: 600;
+    font-size: 0.85rem;
+    min-height: 20px;
+}
+
+.btn-simular {
+    margin-top: 8px;
+    padding: 8px 14px;
+    font-size: 0.78rem;
+    background-color: #f1f5f9;
+    color: #475569;
+    border: 1px dashed #94a3b8;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
 @media (max-width: 850px) {
     .header-principal {
         display: flex;

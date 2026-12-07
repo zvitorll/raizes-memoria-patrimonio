@@ -18,12 +18,12 @@
             <h4>PATRIMÔNIO E ARTE POTIGUAR</h4>
         </div>
         <nav class="nav-links">
-            <h2 class="ativo">Início</h2>
-            <h2>Acervo Limitado</h2>
-            <h2>Acervo Completo</h2>
+            <h2 id="nav-inicio" class="ativo">Início</h2>
+            <h2 id="nav-resumido">Acervo Limitado</h2>
+            <h2 id="nav-completo">Acervo Completo</h2>
         </nav>
         <div class="header-contato">
-            <img src="assets/Instagram.png" alt="Instagram" class="icone-instagram">
+            <img src="assets/Instagram.png" alt="Instagram" id="btn-instagram" class="icone-instagram">
         </div>
     </header>
 <!-- Meio -->
@@ -49,11 +49,11 @@
         <section class="explorar-secao">
             <h2>Escolha como explorar</h2>
             <div class="explorar-botoes">
-                <button class="btn-explorar btn-resumido">
+                <button id="btn-explorar-resumido" class="btn-explorar btn-resumido">
                     <span>Informações resumidas</span>
                     <span class="seta-diagonal">↗</span>
                 </button>
-                <button class="btn-explorar btn-completo">
+                <button id="btn-explorar-completo" class="btn-explorar btn-completo">
                     <span>Informações completas</span>
                     <span class="seta-diagonal">↗</span>
                 </button>
@@ -73,6 +73,19 @@
         </div>
     </footer>
 
+    <dialog id="modal-qrcode" class="modal-camera">
+        <div class="modal-camera-conteudo">
+            <div class="modal-camera-topo">
+                <h3>Leitura QR Code</h3>
+                <button id="btn-fechar-modal" class="btn-fechar">✕</button>
+            </div>
+            <p>Aponte a câmera para o QR Code localizado no Cemitério do Alecrim.</p>
+            <div id="leitor-camera"></div>
+            <p id="mensagem-qrcode" class="msg-status"></p>
+            <button id="btn-simular-qr" class="btn-simular">Simular Leitura</button>
+        </div>
+    </dialog>
+    <script src="https://unpkg.com" type="text/javascript"></script>
     <script src="js/app.js"></script>
     <script src="js/index.js"></script>
 </body>
