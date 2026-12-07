@@ -1,33 +1,36 @@
-const lista = document.getElementById('lista-catalogo');
-const popup = document.getElementById('popup');
+document.addEventListener('DOMContentLoaded', () => {
+    const dialogs = document.querySelectorAll('dialog');
+    const cards = document.querySelectorAll('.catalago');
 
-// Gera os cards (ajuste os nomes conforme o seu data.js)
-lista.innerHTML = acervo.map(item => `
-  <article class="item">
-    <div class="item-imagem">
-      <img src="${item.imagem}" alt="${item.titulo}">
-    </div>
-    <div class="item-corpo">
-      <h3>${item.titulo}</h3>
-      <p>${item.descricao}</p>
-    </div>
-  </article>
-`).join('');
+    // 1. Permite fechar o pop-up clicando fora da caixa (no backdrop)
+    dialogs.forEach((dialog) => {
+        dialog.addEventListener('click', (event) => {
+            const rect = dialog.getBoundingClientRect();
+            const clicouFora =
+                event.clientY < rect.top ||
+                event.clientY > rect.bottom ||
+                event.clientX < rect.left ||
+                event.clientX > rect.right;
 
-// Abre o pop-up ao clicar no card
-lista.addEventListener('click', (e) => {
-  const card = e.target.closest('.item');
-  if (!card) return;
+            if (clicouFora) {
+                dialog.close();
+            }
+        });
+    });
 
-  document.getElementById('popup-img').src = card.querySelector('img').src;
-  document.getElementById('popup-titulo').textContent = card.querySelector('h3').textContent;
-  document.getElementById('popup-descricao').textContent = card.querySelector('p').textContent;
+    // 2. Faz com que clicar no título ou na imagem também abra o pop-up
+    // (evitando que o href="#" jogue a página para o topo)
+    cards.forEach((card) => {
+        const links = card.querySelectorAll('a[href="#"]');
+        const dialog = card.querySelector('dialog');
 
-  popup.showModal();
-});
-
-popup.querySelector('.popup-fechar').addEventListener('click', () => popup.close());
-
-popup.addEventListener('click', (e) => {
-  if (e.target === popup) popup.close();
+        links.forEach((link) => {
+            link.addEventListener('click', (event) => {
+                event.preventDefault();
+                if (dialog) {
+                    dialog.showModal();
+                }
+            });
+        });
+    });
 });
