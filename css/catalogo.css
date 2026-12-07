@@ -192,3 +192,14 @@ dialog button:hover {
         grid-template-columns: 1fr;
     }
 }
+
+/* Adicionar ao final do arquivo: */
+.catalago.acesso-limitado .texto-oculto {
+    display: none;
+}
+
+.catalago.acesso-limitado .texto-visivel::after {
+    content: " [...]";
+    color: #b4693e;
+    font-weight: 600;
+}

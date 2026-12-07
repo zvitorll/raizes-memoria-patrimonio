@@ -2,6 +2,17 @@ document.addEventListener('DOMContentLoaded', () => {
     const dialogs = document.querySelectorAll('dialog');
     const cards = document.querySelectorAll('.catalago');
 
+    // Adicionar logo no início de: document.addEventListener('DOMContentLoaded', () => { ... })
+const temAcessoTotal = typeof verificarAcessoCompleto === 'function' && verificarAcessoCompleto();
+
+cards.forEach((card) => {
+    if (!temAcessoTotal) {
+        card.classList.add('acesso-limitado');
+    } else {
+        card.classList.remove('acesso-limitado');
+    }
+});
+
     // 1. Permite fechar o pop-up clicando fora da caixa (no backdrop)
     dialogs.forEach((dialog) => {
         dialog.addEventListener('click', (event) => {
