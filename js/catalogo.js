@@ -14,9 +14,6 @@ document.addEventListener('DOMContentLoaded', () => {
         }
     });
 
-    // Resto do código do catálogo (busca e modais)...
-});
-
     // Funcionalidade da barra de busca
     const inputBusca = document.getElementById('input-busca');
 
@@ -26,7 +23,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
             cards.forEach((card) => {
                 const textoCard = card.textContent.toLowerCase();
-                
+
                 // Se o texto do card incluir o que foi digitado, ele aparece; senão, é ocultado
                 if (textoCard.includes(termo)) {
                     card.classList.remove('escondido');
